@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.portrait-float {
+  animation: portraitFloat 6s ease-in-out infinite;
+}
+
+.portrait-glow {
+  animation: portraitGlow 5s ease-in-out infinite;
+}
+
+@keyframes portraitFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes portraitGlow {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+body {
+  @apply bg-paper text-text-light font-sans antialiased;
+}
+
+::selection {
+  background-color: #E2A23B;
+  color: #0C1220;
+}
+
+:focus-visible {
+  outline: 2px solid #E2A23B;
+  outline-offset: 3px;
+}
+
+/* subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #EEF1F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7CEDD;
+  border-radius: 999px;
+}
+
+.font-feature-tabular {
+  font-variant-numeric: tabular-nums;
+}
