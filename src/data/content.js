@@ -4,7 +4,7 @@ export const profile = {
   name: 'Rohan Yadav',
   role: 'Frontend Developer',
   tagline: 'React.js · JavaScript · MERN',
-  location: 'Noida, Uttar Pradesh',
+  location: 'Mumabi, Maharashtra, India',
   email: 'rohanraajnet97@gmail.com',
   phone: '+91 73979 19290',
   phoneHref: '+917397919290',
