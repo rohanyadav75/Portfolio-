@@ -12,7 +12,7 @@ export const profile = {
   linkedinLabel: 'linkedin.com/in/rohan-rajnet-yadav',
   github: 'https://github.com/rohanyadav75',
   githubLabel: 'github.com/rohanyadav75',
-  resumeFile: '/files/Rohan_Yadav_Resume.pdf',
+  resumeFile: '/files/Rohan_Yadav_Frontend_Developer_Resume.pdf',
   summary:
     'Frontend Developer with 3+ years of hands-on experience specializing in React.js, WordPress, and JavaScript — with a strong focus on responsive UI development, reusable component architecture, and REST API integration.',
 }
@@ -148,7 +148,7 @@ export const wordpressProjects = [
 
 export const education = [
   {
-    degree: 'M.Sc. Information Technology (Part-time)',
+    degree: 'M.Sc. Information Technology ',
     school: 'Saket College, Kalyan (E), Mumbai',
     period: '2024 — 2026',
   },
